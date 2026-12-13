@@ -26,7 +26,7 @@ Requirements
 
 Installation
 1. Open a terminal on the Debian or Ubuntu VM
-2. Clone the GitHub repository: git clone https://github.com/AbrielGanv/Laser_Tag_Project_SWE
+2. Clone the GitHub repository: git clone https://github.com/purge911/ Laser_Tag_Project_SWE
 3. Move into the project folder: cd Laser_Tag_Project_SWE
 4. Run the installation script: bash install.sh
 5. Wait for all required packages to finish installing.
