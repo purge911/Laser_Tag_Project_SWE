@@ -1,5 +1,11 @@
 README
 
+My Contributions
+- Developed the play-action display to populate and organize registered players into team windows when gameplay begins.
+- Integrated the display with the PostgreSQL-backed player data and existing game-start workflow.
+- Contributed to game-start functionality, UI integration, testing, and collaborative Git/GitHub development through feature branches and pull requests.
+
+
 Team Members
 GitHub Username | Real Name
 ----------------|----------
